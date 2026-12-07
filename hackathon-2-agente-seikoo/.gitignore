@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Claves y secretos (nunca subir)
+.env
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
